@@ -1,0 +1,372 @@
+{
+  "uuid": "8057c71c365a39a57c5a28179f7a2ec0",
+  "path": "Offline/Sth",
+  "name": "Sth",
+  "content": "",
+  "created_at": "2026-04-18 23:17:15",
+  "updated_at": "2026-04-18 23:52:32",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "81190ec2c0f786eec8fbb2f687cffa4f",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "4be373e54b84bc7610843095aa7d4c42": 2,
+        "727f2632a15b434ab9b5dc232b3070a1": 1,
+        "521a8d11a98545188a6bc88d3697d549": 1,
+        "a7a0e276dadd4f8097422d2afc2e1b9c": 2,
+        "bb009484ef804a24ac5d18c54b249586": 2,
+        "62a5d91115c34b5b8d27e6b924c6c14e": 1,
+        "a4eacdcb63554cb08b3b56477817ab57": 1,
+        "24eeb2ceca08480b92b847b6a310acda": 2,
+        "ea16b2718e3343cabbb128e6740d1b51": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "4.7uF",
+          1,
+          "CASE-A_3216",
+          "C1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1u",
+          1,
+          "CASE-A_3216",
+          "C2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          1,
+          "C0603",
+          "C3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100nF",
+          1,
+          "C0603",
+          "C4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "MB10SAT",
+          1,
+          "MBF_4P-L4.8-W3.9-P2.50-LS6.7-BR",
+          "D1",
+          {
+            "Manufacturer Part": "MB10SAT",
+            "Manufacturer": "Agertech(艾吉芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C915739"
+          }
+        ],
+        [
+          "1N4148",
+          1,
+          "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+          "D2",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "STMicroelectronics",
+            "Supplier": "LCSC",
+            "Supplier Part": "C13769"
+          }
+        ],
+        [
+          "BA159",
+          1,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-RD",
+          "D3",
+          {
+            "Manufacturer Part": "BA159",
+            "Manufacturer": "PANJIT(强茂)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C268443"
+          }
+        ],
+        [
+          "220uH",
+          1,
+          "L0603",
+          "L1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "WJ128V-5.0-2P",
+          2,
+          "CONN-TH_2P-P5.00_WJ128V-5.0-2P",
+          "P1,P2",
+          {
+            "Manufacturer Part": "WJ128V-5.0-02P-14-00A",
+            "Manufacturer": "KANGNEX(康奈克斯电气)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C8269"
+          }
+        ],
+        [
+          "1Ω",
+          1,
+          "R0603",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10kΩ",
+          1,
+          "R0603",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "BM2P054F-GE2",
+          1,
+          "SOP-8_L5.0-W4.4-P1.27-LS6.2-BL",
+          "U1",
+          {
+            "Manufacturer Part": "BM2P054F-GE2",
+            "Manufacturer": "ROHM(罗姆)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C509763"
+          }
+        ]
+      ],
+      "updateTime": 1776535443,
+      "createTime": 1776533535,
+      "histories": [],
+      "created_at": "2026-04-18 23:17:15",
+      "updated_at": "2026-04-18 23:49:03"
+    },
+    {
+      "uuid": "0261c97d204b2fecc5dfb79be9da8620",
+      "puuid": "8057c71c365a39a57c5a28179f7a2ec0",
+      "title": "PCB_Sth",
+      "filename": "PCB_Sth.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "ce25118ef0b041b8a773e71ca28ae65d": 2,
+        "f8151fdc728a41ebbc304e11d39e5437": 2,
+        "74beec0815bb4b13a4d0118d898b050a": 1,
+        "6c939f0b67d24ba88150ca5feca61f68": 1,
+        "c2803222ad4b48fb94db0de548a6280a": 1,
+        "1f261cf72cb1479ca32177c31156ede3": 1,
+        "3552a8e27c5a459db1e8804ab2f97839": 2,
+        "398691f1f785460098bbe5ee6590333c": 2,
+        "81b6108d803342bbb33295e02cc40afc": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "4.7uF",
+          1,
+          "CASE-A_3216",
+          "C1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1u",
+          1,
+          "CASE-A_3216",
+          "C2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1uF",
+          1,
+          "C0603",
+          "C3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "100nF",
+          1,
+          "C0603",
+          "C4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "MB10SAT",
+          1,
+          "MBF_4P-L4.8-W3.9-P2.50-LS6.7-BR",
+          "D1",
+          {
+            "Manufacturer Part": "MB10SAT",
+            "Manufacturer": "Agertech(艾吉芯)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C915739"
+          }
+        ],
+        [
+          "1N4148",
+          1,
+          "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+          "D2",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "STMicroelectronics",
+            "Supplier": "LCSC",
+            "Supplier Part": "C13769"
+          }
+        ],
+        [
+          "BA159",
+          1,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-RD",
+          "D3",
+          {
+            "Manufacturer Part": "BA159",
+            "Manufacturer": "PANJIT(强茂)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C268443"
+          }
+        ],
+        [
+          "220uH",
+          1,
+          "L0603",
+          "L1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "WJ128V-5.0-2P",
+          2,
+          "CONN-TH_2P-P5.00_WJ128V-5.0-2P",
+          "P1,P2",
+          {
+            "Manufacturer Part": "WJ128V-5.0-02P-14-00A",
+            "Manufacturer": "KANGNEX(康奈克斯电气)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C8269"
+          }
+        ],
+        [
+          "1Ω",
+          1,
+          "R0603",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10kΩ",
+          1,
+          "R0603",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "BM2P054F-GE2",
+          1,
+          "SOP-8_L5.0-W4.4-P1.27-LS6.2-BL",
+          "U1",
+          {
+            "Manufacturer Part": "BM2P054F-GE2",
+            "Manufacturer": "ROHM(罗姆)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C509763"
+          }
+        ]
+      ],
+      "updateTime": 1776535652,
+      "createTime": 1776535624,
+      "histories": [],
+      "created_at": "2026-04-18 23:52:04",
+      "updated_at": "2026-04-18 23:52:32"
+    }
+  ],
+  "sort": [],
+  "title": "Sth",
+  "foldername": "Sth",
+  "schfilename": "Sth.json",
+  "schfilemtime": 1776535443637
+}
